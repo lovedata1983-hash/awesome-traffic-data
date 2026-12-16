@@ -90,7 +90,7 @@ Census LODES gives home-to-work job counts between census blocks for every state
 | National Household Travel Survey (NHTS) | National sample of households; every trip over 24 hours with purpose, mode, travel time and time of day; 1983, 1990, 1995, 2001, 2009, 2017 and 2022. The download site (nhts.ornl.gov) did not respond when checked | public data | Not stated on page | [highways.dot.gov](https://highways.dot.gov/policy/policy-information/data-programs/national-household-travel-survey-nhts) |
 | NYC TLC Trip Record Data | New York City taxis and for-hire vehicles; pickup and drop-off times and locations per trip; 2009 to 2026 (Parquet) | open download | Not stated on page | [nyc.gov](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) |
 | BTS Daily Mobility Statistics | National, state and county; daily trip counts by distance band from mobile device data; January 2019 to April 2024 | open download | Public domain (US government) | [data.bts.gov](https://data.bts.gov/Research-and-Statistics/Daily-Mobility-Statistics/w96p-f2qv) |
-| TomTom O/D Analysis | Regions you define in GeoJSON; origin-destination trip matrices between each pair of regions, including trips that pass through a "via" region, from anonymized floating car data; 30-day free trial through the TomTom MOVE Portal | free trial | TomTom terms and conditions | [docs.tomtom.com](https://docs.tomtom.com/od-analysis/documentation/v1/product-information/introduction) |
+| TomTom O/D Analysis | Regions you define in GeoJSON; origin-destination trip matrices between each pair of regions, including trips that pass through a "via" region, from anonymized floating car data; 30-day free trial through the TomTom MOVE Portal | free trial | TomTom terms and conditions | [docs.tomtom.com](https://docs.tomtom.com/od-analysis/documentation/v1/product-information/introduction?utm_source=github&utm_medium=referral&utm_content=awesome-traffic-data) |
 
 ## Where can I get US crash data?
 
@@ -133,13 +133,13 @@ Databricks Marketplace has free traffic data samples from TomTom and Precisely a
 | Precisely StreetPro Navigation Premium USA Sample | Navigable road network; San Francisco area | free sample | Precisely trial evaluation terms | [Databricks Marketplace](https://marketplace.databricks.com/details/e1298eff-03d5-4392-82a0-61040d80b0d6/Precisely_StreetPro-Navigation-Premium-USA-Sample) |
 | Dataflix Safety & Behavior Dataset | Crash and driver behavior data built from NHTSA, NCSA and BEA sources | free listing | Dataflix dataset license | [Databricks Marketplace](https://marketplace.databricks.com/details/58d90d21-ce41-4ab4-a1b4-cd236115a210/Dataflix-Inc_Safety-Behavior-Dataset) |
 
-The code in [tomtom-data-examples](https://github.com/tomtom-international/tomtom-data-examples) has notebooks for the TomTom samples. The code is Apache-2.0 but does not cover the data: data use is governed by the TomTom terms and conditions.
+To load the TomTom samples, follow the [get-started guide for Databricks](https://www.tomtom.com/newsroom/product-focus/get-started-with-tomtom-traffic-and-maps-on-databricks/?utm_source=github&utm_medium=referral&utm_content=awesome-traffic-data). The code in [tomtom-data-examples](https://github.com/tomtom-international/tomtom-data-examples) has notebooks for the TomTom samples. The code is Apache-2.0 but does not cover the data: data use is governed by the TomTom terms and conditions.
 
 ### Trials outside marketplaces
 
 | Source | What it covers | Access | License | Link |
 |---|---|---|---|---|
-| TomTom MOVE Portal | Traffic Stats and O/D Analysis in the browser: historical speeds and travel times for roads you select, and origin-destination trip matrices between regions you define; 30-day free trial | free trial | TomTom terms and conditions | [docs.tomtom.com](https://docs.tomtom.com/od-analysis/documentation/v1/product-information/introduction) |
+| TomTom MOVE Portal | Traffic Stats and O/D Analysis in the browser: historical speeds and travel times for roads you select, and origin-destination trip matrices between regions you define; 30-day free trial | free trial | TomTom terms and conditions | [docs.tomtom.com](https://docs.tomtom.com/od-analysis/documentation/v1/product-information/introduction?utm_source=github&utm_medium=referral&utm_content=awesome-traffic-data) |
 | INRIX IQ | Mobility analytics applications to explore and visualize location data; sign-up page says no credit card is needed | free account (evaluation terms) | INRIX IQ terms of use and evaluation terms | [iq.inrix.com](https://iq.inrix.com/) |
 
 ## Other lists
