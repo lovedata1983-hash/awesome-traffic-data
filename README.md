@@ -14,6 +14,14 @@ Public sources come first in every section. Commercial sources follow only where
 
 **License** gives what the source page states. "Not stated on page" means the page names no license, so read the source's own terms before you reuse the data.
 
+## Who is this for?
+
+Data scientists, data engineers and analysts who need road traffic data for the US. Use it to:
+
+- Find a public source before you buy data
+- See which paid sources have a free sample or a trial
+- Check the access terms and the license of a source
+
 ## Contents
 
 - [Where can I get traffic volume data by road segment?](#where-can-i-get-traffic-volume-data-by-road-segment)
