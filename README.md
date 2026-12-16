@@ -24,6 +24,7 @@ Public sources come first in every section. Commercial sources follow only where
 - [Where can I get US crash data?](#where-can-i-get-us-crash-data)
 - [Where can I get a road network with attributes?](#where-can-i-get-a-road-network-with-attributes)
 - [Free samples on data marketplaces](#free-samples-on-data-marketplaces)
+- [Worked examples](#worked-examples)
 - [Other lists](#other-lists)
 
 ## Where can I get traffic volume data by road segment?
@@ -141,6 +142,13 @@ To load the TomTom samples, follow the [get-started guide for Databricks](https:
 |---|---|---|---|---|
 | TomTom MOVE Portal | Traffic Stats and O/D Analysis in the browser: historical speeds and travel times for roads you select, and origin-destination trip matrices between regions you define; 30-day free trial | free trial | TomTom terms and conditions | [docs.tomtom.com](https://docs.tomtom.com/od-analysis/documentation/v1/product-information/introduction?utm_source=github&utm_medium=referral&utm_content=awesome-traffic-data) |
 | INRIX IQ | Mobility analytics applications to explore and visualize location data; sign-up page says no credit card is needed | free account (evaluation terms) | INRIX IQ terms of use and evaluation terms | [iq.inrix.com](https://iq.inrix.com/) |
+
+## Worked examples
+
+- [Traffic exposure per road segment in pandas](https://dev.to/lovedata83/traffic-exposure-per-road-segment-in-pandas-hfc): vehicle-miles per segment and hour from AADT, rolled up to areas.
+- [What insurers get wrong with traffic data in claims analysis](https://dev.to/lovedata83/what-insurers-get-wrong-with-traffic-data-in-claims-analysis-56co): six mistakes when you look up the traffic at one place and time, with SQL and Python.
+- [How current is traffic data?](https://dev.to/lovedata83/how-current-is-traffic-data-real-time-historical-and-road-data-freshness-explained-3hk8): what to ask about updates, periods and versions.
+- [road-network-geoparquet](https://github.com/lovedata1983-hash/road-network-geoparquet): a Los Angeles County road network with AADT per segment in GeoParquet.
 
 ## Other lists
 
